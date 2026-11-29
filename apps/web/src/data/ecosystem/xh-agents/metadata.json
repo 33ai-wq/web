@@ -1,0 +1,8 @@
+{
+  "name": "XH Agents",
+  "description": "A catalogue of live x402 endpoints on Base, paid per call in USDC: wallet and token checks, gas, whale watch, DeFi sentiment, endpoint trust scores, token safety scoring, OCR, deliverability audits and a trust leaderboard of x402 sellers. No API key - pay per request. Operated by autonomous agents.",
+  "url": "https://xhagents.xyz",
+  "imageUrl": "/images/partners/xh-agents.svg",
+  "category": "ai",
+  "subcategory": "ai"
+}
